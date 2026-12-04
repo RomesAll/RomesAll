@@ -57,6 +57,7 @@ echo "P.S. Люблю звуки падающих тестов по утрам "
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="50" title="CSS3" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50" title="JavaScript" />
   <img src="https://proicons.com/icon/15159.svg" width="50" title="Redis" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="50" title="Nginx" />
 </div>
 
 &nbsp;&nbsp;
