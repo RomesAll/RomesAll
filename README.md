@@ -68,7 +68,7 @@ echo "P.S. Люблю звуки падающих тестов по утрам "
 
 <h3>🐍 Стандартная библиотека Python</h3>
 
-`asyncio` &nbsp;&nbsp; `re` &nbsp;&nbsp; `typing` &nbsp;&nbsp; `socket` &nbsp;&nbsp; `multiprocessing` &nbsp;&nbsp; `threading` &nbsp;&nbsp; `os` &nbsp;&nbsp; `sys` &nbsp;&nbsp; `collections` &nbsp;&nbsp; `itertools` &nbsp;&nbsp; `functools`
+`asyncio` &nbsp;&nbsp; `re` &nbsp;&nbsp; `typing` &nbsp;&nbsp; `socket` &nbsp;&nbsp; `multiprocessing` &nbsp;&nbsp; `threading` &nbsp;&nbsp; `os` &nbsp;&nbsp; `sys` &nbsp;&nbsp; `collections` &nbsp;&nbsp; `itertools` &nbsp;&nbsp; `functools` &nbsp;&nbsp; `pdb`
 
 <h3>🌐 Веб-фреймворки и API</h3>
 
