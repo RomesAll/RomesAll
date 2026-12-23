@@ -1,0 +1,75 @@
+# Python Backend Developer (FastAPI / Junior)
+**Бескокотов Роман Вячеславович**
+
+📍 Город: Мурманск  
+📞 Телефон: +7 (902) 134-82-95  
+📧 Email: romesky845@gmail.com  
+🔗 GitHub: [github.com/RomesAll](https://github.com/RomesAll)  
+💬 Telegram: @Romeis1
+
+---
+
+### О себе
+Backend Python-разработчик. Пишу REST API на FastAPI, работаю с PostgreSQL через SQLAlchemy и Alembic, настраиваю запуск через Docker. Есть пет-проекты: WebSocket-чат, форма авторизации/регистрации, реализация красно-чёрного дерева. Имею профильное среднее специальное образование и продолжаю обучение на 4 курсе ВУЗа, заочно. Ищу позицию Junior Python Backend Developer.
+
+### Мое образование
+| Образовательное учреждение | Специальность | Форма обучения | Срок обучения |
+|:--------------------------|:--------------|:--------------:|:-------------:|
+| [Мурманский Колледж Экономики и Информационных Технологий](https://mkeiit.ru/) | ИВТ | Очная | 2018–2022 г. |
+| [Мурманский Арктический Университет](https://mauniver.ru/) | ИВТ | Заочная | 2023–2028 г. |
+
+### Технологический стек
+
+- **Python** — backend-разработка, `async/await`, типизация
+- **FastAPI** — REST API
+- **PostgreSQL + SQLAlchemy + Alembic** — БД и миграции
+- **Redis** — кеширование
+- **Celery + RabbitMQ** — очереди задач
+- **MongoDB** — NoSQL
+- **Docker** — контейнеризация
+- **Nginx** — веб-сервер / прокси
+- **Git** — контроль версий
+- **HTML5, CSS3, JavaScript** — базовые знания фронтенда
+
+### Знаком со следующими библиотеками Python
+
+#### Стандартная библиотека Python
+`asyncio` `re` `typing` `socket` `multiprocessing` `threading` `os` `sys` `collections` `itertools` `functools` `pdb`
+
+#### Веб-фреймворки и API
+`fastapi`
+
+#### Базы данных
+`sqlalchemy` `redis` `pymongo` `motor` `alembic`
+
+#### Серверы и запуск (ASGI/WSGI)
+`uvicorn` `gunicorn`
+
+#### HTTP-клиенты
+`requests` `httpx`
+
+#### Безопасность и аутентификация
+`passlib` `pyjwt` `authlib`
+
+#### Логирование
+`structlog` `logging`
+
+#### Валидация данных
+`pydantic`
+
+#### Очереди и брокеры
+`celery` `pika`
+
+#### Тестирование и качество кода
+`pytest` `ruff`
+
+### Проекты (Пет-проекты)
+
+**1. WebSocket чат** — [github.com/RomesAll/socket-chat](https://github.com/RomesAll/socket-chat)  
+* Реализация чата в реальном времени с использованием WebSocket и асинхронного программирования.
+
+**2. Реализация красно-чёрного дерева** — [github.com/RomesAll/red-black-tree](https://github.com/RomesAll/red-black-tree)  
+* Самостоятельная реализация сбалансированного дерева поиска на Python.
+
+**3. Форма авторизации и регистрации (Mini)** — [github.com/RomesAll/auth-form-mini](https://github.com/RomesAll/auth-form-mini)  
+* Backend-часть формы аутентификации: валидация данных через Pydantic, хеширование паролей (`passlib`), выдача токенов (`pyjwt`).
